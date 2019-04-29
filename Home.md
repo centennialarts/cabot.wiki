@@ -6,8 +6,10 @@ Supported in Python Version 3.x
 
 # Module Dependencies
 
+```
 pip install irc
 pip install requests
+```
 
 # Structure
 
