@@ -1,5 +1,7 @@
 Welcome to the caBot wiki!
 
+[Project Branch Policies](Branch_Policies.md)
+
 We will be updated the purpose and features of the caBot here.
 
 Supported in Python Version 3.x
