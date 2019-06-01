@@ -28,7 +28,7 @@ OAuth Key can be obtained at https://twitchapps.com/tmi/
 
 ## Backend Modules
 
-These are modules that register commands to act on and provide the backend integrations for the module's specific integrations. The can be anything from an asyncrounous RESTful API call or an active TCP Socket for realtime actions.
+These are modules that register commands to act on and provide the backend integrations for the module's specific integrations. The can be anything from an asynchronous RESTful API call or an active TCP Socket for real-time actions.
 
 ### Currently Integrated Backend Modules
 
