@@ -17,7 +17,7 @@ pip install requests
 
 ## Command Modules
 
-These are modules that pass commands into the bot for processing
+These are modules that pass commands into the bot for processing.
 
 ### Currently Integrated Command Modules
 
